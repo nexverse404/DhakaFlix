@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="DhakaFlix logo">
+  <rect width="512" height="512" rx="116" fill="#000000"/>
+  <path fill="#FF5B3D" fill-rule="evenodd" d="M128 104h136c90 0 148 60 148 152s-58 152-148 152H128V104Zm78 72v160h58c46 0 72-30 72-80s-26-80-72-80h-58Z"/>
+  <path fill="#D93C22" d="M128 360 206 282v126h-78v-48Z"/>
+</svg>

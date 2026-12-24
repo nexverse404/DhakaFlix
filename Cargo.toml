@@ -1,0 +1,49 @@
+[package]
+name = "dhakaflix"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+description = "A native DhakaFlix library and screening room with a built-in libmpv player"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/nexverse404/DhakaFlix"
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = [
+    "accesskit",
+    "default_fonts",
+    "glow",
+    "links",
+    "persistence",
+    "wayland",
+    "x11",
+] }
+flate2 = "1"
+image = { version = "0.25", default-features = false, features = ["gif", "jpeg", "png", "webp"] }
+libloading = "0.8"
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+ureq = { version = "3", default-features = false }
+winit = { version = "0.30", default-features = false, features = [
+    "wayland-csd-adwaita",
+    "wayland-dlopen",
+] }
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
+opt-level = 3
+panic = "abort"
+strip = true
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+unwrap_used = "warn"
+expect_used = "warn"
