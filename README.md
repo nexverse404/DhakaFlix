@@ -323,12 +323,10 @@ for the full text.
 
 Third-party components and their licences are listed in
 `THIRD_PARTY_NOTICES.md`. The Windows installer copies it as
-`THIRD_PARTY_NOTICES.txt`, copies the VLC licence as `VLC-COPYING.txt` and
-includes the font licence texts in `licenses\`.
+`THIRD_PARTY_NOTICES.txt`, copies the VLC licence as `VLC-COPYING.txt` and includes the font licence texts in `licenses\`.
 
 This program is distributed in the hope that it will be useful, but without
-any warranty, without even the implied warranty of merchantability or fitness
-for a particular purpose.
+any warranty, without even the implied warranty of merchantability or fitness for a particular purpose.
 
 Third-party components keep their own licences.
 
@@ -345,18 +343,9 @@ Third-party components keep their own licences.
 
 DhakaFlix is designed and built by
 [nexverse404](https://github.com/nexverse404). The interface and engineering
-direction follow the project's design, egui and Rust skill guides in
-`.skills/`. The player integrates VLC through the documented LibVLC 3.0 C
-API and its memory video callbacks.
-
-On first open the app shows a credits dialog with links to the GitHub
-repository and the donation page. The same links are in Settings under
-Credits. The donation page at
-`https://nexverse404.github.io/DhakaFlix#donate` is shown only when USDT,
-USDC, BTC, LTC and ETH addresses are set in `docs/donate.js`.
+direction follow the project's design, egui and Rust. The player integrates VLC through the documented LibVLC 3.0 C API and its memory video callbacks.
 
 ## Support
 
-If DhakaFlix saves you time, you can support development through the donation
-page above. The page stays hidden until wallet addresses are configured, so
-it never shows an empty or broken donate screen.
+Software Development and Maintenance take time, effort and dedication. If you like using the software, consider donating.
+[Click here to Support Us](https://nexverse404.github.io/DhakaFlix/#donate)
